@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T13:13:40.453149+00:00",
-  "total": 53,
+  "updated_at": "2026-12-26T13:21:49.965048+00:00",
+  "total": 52,
   "records": [
     {
       "type": "Research Paper",
@@ -1239,25 +1239,6 @@
       ],
       "properties": [],
       "technical_relevance": "High"
-    },
-    {
-      "type": "Patent",
-      "category": "Foaming Technology",
-      "title_original": "4-Methyl-1-pentene resin foam and process for producing the same",
-      "title_en": "4-Methyl-1-pentene resin foam and process for producing the same",
-      "language": "en",
-      "date": "2024-06-25",
-      "source": "Google Patents",
-      "publication_number": "CN118240261A",
-      "url": "https://patents.google.com/patent/CN118240261A/zh",
-      "summary_en": "4-methyl-1-pentene resin foam and preparation method; check whether processing is applicable to current TPX trials.",
-      "key_takeaway_en": "",
-      "material_system": "TPX/PMP",
-      "review_status": "pending",
-      "relevance": "Needs Review",
-      "technical_relevance": "Needs Review",
-      "discovery_source": "Google Patents public patent page",
-      "screening_note": "Source-linked candidate; publication/claims and legal status require manual verification."
     },
     {
       "type": "Patent",
