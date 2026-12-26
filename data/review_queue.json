@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T13:21:49.965048+00:00",
-  "total": 52,
+  "updated_at": "2026-12-26T13:22:06.317948+00:00",
+  "total": 51,
   "records": [
     {
       "type": "Research Paper",
@@ -1239,25 +1239,6 @@
       ],
       "properties": [],
       "technical_relevance": "High"
-    },
-    {
-      "type": "Patent",
-      "category": "Foaming Technology",
-      "title_original": "一种物理发泡氟化物电缆料及其制备方法",
-      "title_en": "一种物理发泡氟化物电缆料及其制备方法",
-      "language": "zh",
-      "date": "2020-04-07",
-      "source": "Google Patents",
-      "publication_number": "CN110964278A",
-      "url": "https://patents.google.com/patent/CN110964278A/zh",
-      "summary_en": "Physical foaming fluoropolymer cable compound; abstract describes boron nitride nucleating agent.",
-      "key_takeaway_en": "",
-      "material_system": "Fluoropolymer",
-      "review_status": "pending",
-      "relevance": "Needs Review",
-      "technical_relevance": "Needs Review",
-      "discovery_source": "Google Patents public patent page",
-      "screening_note": "Source-linked candidate; publication/claims and legal status require manual verification."
     },
     {
       "type": "Patent",
