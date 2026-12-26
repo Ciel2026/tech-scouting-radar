@@ -1,0 +1,44 @@
+name: Publish Reviewed Patent
+
+on:
+  workflow_dispatch:
+    inputs:
+      patent_number:
+        description: 'Patent publication number to approve'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Approve selected patent
+        env:
+          PATENT_NUMBER: ${{ inputs.patent_number }}
+        run: python review_publish.py --approve "$PATENT_NUMBER"
+
+      - name: Commit published records
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/records.json data/review_queue.json
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish reviewed patent"
+            git push
+          else
+            echo "No changes to commit"
+          fi
