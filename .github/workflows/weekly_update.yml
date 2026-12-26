@@ -6,6 +6,15 @@ on:
     - cron: '0 2 * * 1'
 
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Select collection mode'
+        required: true
+        default: 'weekly'
+        type: choice
+        options:
+          - weekly
+          - backfill
 
 permissions:
   contents: write
@@ -24,7 +33,15 @@ jobs:
           python-version: '3.12'
 
       - name: Run technology scouting
-        run: python fetch_articles_v5.py
+        env:
+          RUN_MODE: ${{ github.event.inputs.mode }}
+        run: |
+          if [ "$RUN_MODE" = "backfill" ]; then
+            python fetch_articles_v5.py --backfill
+          else
+            python fetch_articles_v5.py
+          fi
+
 
       - name: Update archive index
         run: |
