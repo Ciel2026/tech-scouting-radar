@@ -42,7 +42,9 @@ jobs:
             python fetch_articles_v5_1.py
           fi
 
-
+      - name: Import verified patent candidates
+        run: python import_verified_patents.py
+        
       - name: Update archive index
         run: |
           python - <<'PY'
