@@ -37,9 +37,9 @@ jobs:
           RUN_MODE: ${{ github.event.inputs.mode }}
         run: |
           if [ "$RUN_MODE" = "backfill" ]; then
-            python fetch_articles_v5.py --backfill
+            python fetch_articles_v5_1.py --backfill
           else
-            python fetch_articles_v5.py
+            python fetch_articles_v5_1.py
           fi
 
 
