@@ -24,7 +24,7 @@ jobs:
           python-version: '3.12'
 
       - name: Run technology scouting
-        run: python fetch_articles_v4.py
+        run: python fetch_articles_v4_1.py
 
       - name: Update archive index
         run: |
