@@ -1,0 +1,40 @@
+{
+  "updated_at": "2026-12-26T08:31:50.454875+00:00",
+  "total": 2,
+  "records": [
+    {
+      "type": "Research Paper",
+      "category": "Dk/Df Testing",
+      "title_original": "Noncontact characterization of individual nanoparticles near a dielectric interface: conditional metrological performance and physical limits",
+      "title_en": "Noncontact characterization of individual nanoparticles near a dielectric interface: conditional metrological performance and physical limits",
+      "language": "en",
+      "date": "2026-12-26",
+      "source": "Optica Publishing Group",
+      "publisher": "Optica Publishing Group",
+      "doi": "10.1364/opticaopen.35493748",
+      "url": "https://doi.org/10.1364/opticaopen.35493748",
+      "summary_en": "",
+      "key_takeaway_en": "",
+      "search_keyword": "split post dielectric resonator",
+      "review_status": "pending",
+      "relevance": "Needs Review"
+    },
+    {
+      "type": "Research Paper",
+      "category": "Dk/Df Testing",
+      "title_original": "Noncontact characterization of individual nanoparticles near a dielectric interface: conditional metrological performance and physical limits",
+      "title_en": "Noncontact characterization of individual nanoparticles near a dielectric interface: conditional metrological performance and physical limits",
+      "language": "en",
+      "date": "2026-12-26",
+      "source": "Optica Publishing Group",
+      "publisher": "Optica Publishing Group",
+      "doi": "10.1364/opticaopen.35493748.v1",
+      "url": "https://doi.org/10.1364/opticaopen.35493748.v1",
+      "summary_en": "",
+      "key_takeaway_en": "",
+      "search_keyword": "split post dielectric resonator",
+      "review_status": "pending",
+      "relevance": "Needs Review"
+    }
+  ]
+}
