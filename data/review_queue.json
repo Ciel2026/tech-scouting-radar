@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T13:22:06.317948+00:00",
-  "total": 51,
+  "updated_at": "2026-12-26T13:22:29.379206+00:00",
+  "total": 50,
   "records": [
     {
       "type": "Research Paper",
@@ -1251,25 +1251,6 @@
       "publication_number": "CN1639254A",
       "url": "https://patents.google.com/patent/CN1639254A/zh",
       "summary_en": "Fluororesin composition with fine-cell foam insulation application; check claims and family.",
-      "key_takeaway_en": "",
-      "material_system": "Fluoropolymer",
-      "review_status": "pending",
-      "relevance": "Needs Review",
-      "technical_relevance": "Needs Review",
-      "discovery_source": "Google Patents public patent page",
-      "screening_note": "Source-linked candidate; publication/claims and legal status require manual verification."
-    },
-    {
-      "type": "Patent",
-      "category": "Foaming Technology",
-      "title_original": "Foamed resin molded product, foamed insulated wire, cable and method of manufacturing foamed resin molded product",
-      "title_en": "Foamed resin molded product, foamed insulated wire, cable and method of manufacturing foamed resin molded product",
-      "language": "en",
-      "date": "2014-03-26",
-      "source": "Google Patents",
-      "publication_number": "CN103665679A",
-      "url": "https://patents.google.com/patent/CN103665679A/zh",
-      "summary_en": "Foamed insulation wire/cable process; review resin composition and manufacturing conditions.",
       "key_takeaway_en": "",
       "material_system": "Fluoropolymer",
       "review_status": "pending",

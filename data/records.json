@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T13:22:06.316811+00:00",
-  "total": 3,
+  "updated_at": "2026-12-26T13:22:29.378538+00:00",
+  "total": 4,
   "records": [
     {
       "type": "Patent",
@@ -61,6 +61,26 @@
       "discovery_source": "Google Patents public patent page",
       "screening_note": "Source-linked candidate; publication/claims and legal status require manual verification.",
       "reviewed_at": "2026-12-26T13:22:06.316790+00:00"
+    },
+    {
+      "type": "Patent",
+      "category": "Foaming Technology",
+      "title_original": "Foamed resin molded product, foamed insulated wire, cable and method of manufacturing foamed resin molded product",
+      "title_en": "Foamed resin molded product, foamed insulated wire, cable and method of manufacturing foamed resin molded product",
+      "language": "en",
+      "date": "2014-03-26",
+      "source": "Google Patents",
+      "publication_number": "CN103665679A",
+      "url": "https://patents.google.com/patent/CN103665679A/zh",
+      "summary_en": "Foamed insulation wire/cable process; review resin composition and manufacturing conditions.",
+      "key_takeaway_en": "",
+      "material_system": "Fluoropolymer",
+      "review_status": "approved",
+      "relevance": "Needs Review",
+      "technical_relevance": "Needs Review",
+      "discovery_source": "Google Patents public patent page",
+      "screening_note": "Source-linked candidate; publication/claims and legal status require manual verification.",
+      "reviewed_at": "2026-12-26T13:22:29.378525+00:00"
     }
   ]
 }
