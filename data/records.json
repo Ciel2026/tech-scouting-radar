@@ -1,5 +1,26 @@
 {
-  "updated_at": "2026-12-26T12:51:28.119906+00:00",
-  "total": 0,
-  "records": []
+  "updated_at": "2026-12-26T13:13:40.452555+00:00",
+  "total": 1,
+  "records": [
+    {
+      "type": "Patent",
+      "category": "Foaming Technology",
+      "title_original": "Foaming material, preparation method thereof and foaming product",
+      "title_en": "Foaming material, preparation method thereof and foaming product",
+      "language": "en",
+      "date": "2020-04-17",
+      "source": "Google Patents",
+      "publication_number": "CN111019247A",
+      "url": "https://patents.google.com/patent/CN111019247A/zh",
+      "summary_en": "TPX-containing formulation and supercritical foaming; check claims for precise material/process scope.",
+      "key_takeaway_en": "",
+      "material_system": "TPX/PMP",
+      "review_status": "approved",
+      "relevance": "High",
+      "technical_relevance": "High",
+      "discovery_source": "Google Patents public patent page",
+      "screening_note": "Source-linked candidate; publication/claims and legal status require manual verification.",
+      "reviewed_at": "2026-12-26T13:13:40.452539+00:00"
+    }
+  ]
 }
