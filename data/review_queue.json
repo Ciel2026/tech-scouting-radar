@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:59:00.914041+00:00",
+  "updated_at": "2026-12-26T11:15:02.242353+00:00",
   "total": 49,
   "records": [
     {
@@ -19,8 +19,13 @@
       "journal": "",
       "abstract_original": "Noncontact characterization of individual nanoparticles near a dielectric interface requires adequate measurement sensitivity, limited heating, and stable confinement. We numerically investigate joint estimation of radius, surface gap, and extinction coefficient using optical forces and calibrated absorbed power. Thermal screening of silicon, germanium, and gold at 1064 nm motivates further study of weakly absorbing silicon. At 1150 nm, all 147 sampled parameter combinations satisfy local uncertainty targets under the baseline model, and 287 of 300 noisy retrievals across 24 configurations satisfy joint criteria. These results are conditional on 5 nm RMS gap fluctuations, 0.5 nm state drift, a 10 aN force-readout floor, 0.20 pW additive absorbed-power uncertainty, and 3% transfer calibration standard uncertainty. At a higher assumed detector-noise level, 1100 nm offers a better balance of geometric and absorption sensitivity. The screened passive positioning designs cannot achieve the required stiffness, and the most favorable photothermal candidate has a median equivalent readout uncertainty of 2.5 pW. The study establishes conditional identifiability and quantifies physical implementation requirements, not the accuracy of an experimentally realized instrument.",
       "discovery_source": "Crossref",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 25,
+      "screening_reason": "No core technical concept found in title or available abstract.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Industry News",
@@ -37,8 +42,13 @@
       "relevance": "Low",
       "monitored_company": "Meta",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 58,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 25,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "No core technical concept found in title or available abstract. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Industry News",
@@ -52,11 +62,16 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Medium",
+      "relevance": "Low",
       "monitored_company": "Samtec",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 72,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 25,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "No core technical concept found in title or available abstract. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Industry News",
@@ -70,11 +85,16 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "Medium",
       "monitored_company": "Meta",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 58,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 74,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "Core match in title=True, abstract=False; context matches=1. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Medium"
     },
     {
       "type": "Research Paper",
@@ -93,8 +113,15 @@
       "journal": "Journal of Elastomers & Plastics",
       "abstract_original": "In this study, hybrid nanocomposite films based on Polyvinyl Alcohol (PVA) and Carboxymethyl Cellulose (CMC), incorporating Silicon Carbide (SiC) and Silicon Dioxide (SiO 2) nanoparticles, were successfully fabricated through the solution casting technique. The polymer blend consisted of 90 wt% PVA and 10 wt% CMC, with nanofiller concentrations of 1, 2, and 3 wt%. The primary novelty of this work lies in the combined incorporation of SiC–SiO 2 nanofillers into a PVA–CMC polymer matrix to tailor its optical and dielectric properties for potential optoelectronic and energy-storage applications. Fourier Transform Infrared Spectroscopy (FTIR) confirmed the presence of characteristic functional groups and interactions between the polymer matrix and nanofillers. Ultraviolet–Visible (UV–Vis) spectroscopic analysis demonstrated a systematic enhancement in optical absorption and a corresponding reduction in transmittance with increasing nanofiller concentration, resulting in a maximum 68% increase in absorbance at 400 nm. Microscopic observations revealed relatively uniform nanoparticle distribution at 1 wt% loading, whereas higher concentrations promoted particle agglomeration. Furthermore, the optical band gap exhibited a significant reduction from 3.5 to 3.2 electron volts for the indirect transition and from the corresponding initial value to 2.9 electron volts for the forbidden transition. The refractive index, dielectric parameters, and optical conductivity also exhibited noticeable variations with nanofiller concentration, indicating the effective modification of the material’s optical and electrical responses. Notably, the dielectric constant increased from 5.34 to 6 at 100 hertz, demonstrating improved dielectric polarization behaviour. These results establish the potential of SiC–SiO 2 -reinforced PVA–CMC hybrid nanocomposite films as promising materials for optoelectronic devices and dielectric energy-storage applications.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 25,
+      "screening_reason": "No core technical concept found in title or available abstract.",
+      "materials": [],
+      "processes": [],
+      "properties": [
+        "Dk/Permittivity"
+      ],
+      "technical_relevance": "Low"
     },
     {
       "type": "Industry News",
@@ -111,8 +138,13 @@
       "relevance": "Low",
       "monitored_company": "Meta",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 58,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 25,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "No core technical concept found in title or available abstract. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Research Paper",
@@ -126,13 +158,23 @@
       "summary_en": "Phthalonitrile resins have attracted considerable attention in aerospace and high‑frequency electronics because of their exceptional thermal stability and intrinsic flame retardancy. However, conventional bisphenol A‑type phthalonitrile resins (BAPNs) rely on fossil‑based feedstocks and suffer from a critical trade‑off between flame retardancy and high‑frequency wave‑transparent dielectric performance. Herein, a novel bio‑based phthalonitrile resin (VAPN) was synthesized from naturally occurring daidzein and systematically compared with BAPN without any external fillers. The curing behavior, thermal stability, combustion performance, and high‑frequency dielectric properties were comprehensively investigated. Remarkably, owing to the benzopyran rigid conjugated fused‑ring structure of daidzein, VAPN achieves significantly enhanced thermal stability and a V-0 rating in UL-94 vertical burning tests, whereas simultaneously exhibiting a 7%-11% reduction in the dielectric constant (2.68–2.90) compared with BAPN (3.00–3.15) over the 8–13 GHz range, along with maintaining low dielectric loss, demonstrating excellent wave‑transparent potential. Combined with Raman spectroscopy, XPS, and TG‑IR analysis, the results of mechanistic investigations reveal that VAPN can form a highly graphitized dense char layer (condensed‑phase barrier) during combustion, while pyrolysis releases inert gases, including H 2 O, CO 2 , and NH 3 (gas‑phase dilution), thereby achieving a synergistic flame‑retardant effect. This work indicates that VAPN has application potential for high-frequency signal transmission, radar wave-transparent components, and high-temperature protection, and also provides a molecular design strategy for bio-based high-performance phthalonitrile resins.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "Excluded",
       "doi": "10.1016/j.indcrop.2026.125020",
       "journal": "Industrial Crops and Products",
       "abstract_original": "Phthalonitrile resins have attracted considerable attention in aerospace and high‑frequency electronics because of their exceptional thermal stability and intrinsic flame retardancy. However, conventional bisphenol A‑type phthalonitrile resins (BAPNs) rely on fossil‑based feedstocks and suffer from a critical trade‑off between flame retardancy and high‑frequency wave‑transparent dielectric performance. Herein, a novel bio‑based phthalonitrile resin (VAPN) was synthesized from naturally occurring daidzein and systematically compared with BAPN without any external fillers. The curing behavior, thermal stability, combustion performance, and high‑frequency dielectric properties were comprehensively investigated. Remarkably, owing to the benzopyran rigid conjugated fused‑ring structure of daidzein, VAPN achieves significantly enhanced thermal stability and a V-0 rating in UL-94 vertical burning tests, whereas simultaneously exhibiting a 7%-11% reduction in the dielectric constant (2.68–2.90) compared with BAPN (3.00–3.15) over the 8–13 GHz range, along with maintaining low dielectric loss, demonstrating excellent wave‑transparent potential. Combined with Raman spectroscopy, XPS, and TG‑IR analysis, the results of mechanistic investigations reveal that VAPN can form a highly graphitized dense char layer (condensed‑phase barrier) during combustion, while pyrolysis releases inert gases, including H 2 O, CO 2 , and NH 3 (gas‑phase dilution), thereby achieving a synergistic flame‑retardant effect. This work indicates that VAPN has application potential for high-frequency signal transmission, radar wave-transparent components, and high-temperature protection, and also provides a molecular design strategy for bio-based high-performance phthalonitrile resins.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 10,
+      "screening_reason": "Excluded by non-target application, market/investment, or domain-specific negative terms.",
+      "materials": [
+        "Phthalonitrile"
+      ],
+      "processes": [],
+      "properties": [
+        "Dk/Permittivity",
+        "Df/Loss Tangent"
+      ],
+      "technical_relevance": "Excluded"
     },
     {
       "type": "Research Paper",
@@ -146,13 +188,18 @@
       "summary_en": "Abstract The valorization of coal fly ash into functional membrane materials provides a sustainable approach to water treatment while mitigating industrial solid-waste disposal. In this study, TiO₂/geopolymer membranes were fabricated from coal fly ash collected from the Pulang Pisau coal-fired power plant, Indonesia, through alkali activation followed by H₂O₂-assisted direct foaming. The effects of H₂O₂ loading (0, 2, 4, and 6 wt%) on membrane structure, surface wettability, permeability, and humic acid (HA) removal were systematically investigated. The incorporation of TiO₂ into the geopolymer matrix was confirmed by FTIR and XRD analyses. Increasing H₂O₂ loading promoted pore formation and enhanced surface hydrophilicity, with the water contact angle decreasing from 21.6° for the pristine geopolymer membrane to 15.2° for the TGH6 membrane. Membrane porosity increased progressively from 15.2% for the pristine geopolymer to 42.3% for TGH6, confirming the effectiveness of H₂O₂-assisted foaming in developing a more open porous structure. The enhanced pore structure substantially improved water permeability; however, excessive pore development resulted in reduced HA retention. The highest HA rejection of 89.2% was obtained for TGH4, whereas TGH6 exhibited higher water flux but lower HA rejection, demonstrating a clear permeability–selectivity trade-off. Among the investigated formulations, TGH4 provided the most favorable balance between water permeability and HA removal. The results demonstrate that H₂O₂-assisted direct foaming is an effective strategy for tailoring the pore structure and separation performance of TiO₂/geopolymer membranes, while simultaneously providing a waste-to-value pathway for the utilization of coal fly ash in sustainable water-treatment applications.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "Excluded",
       "doi": "10.21203/rs.3.rs-11891481/v1",
       "journal": "",
       "abstract_original": "Abstract The valorization of coal fly ash into functional membrane materials provides a sustainable approach to water treatment while mitigating industrial solid-waste disposal. In this study, TiO₂/geopolymer membranes were fabricated from coal fly ash collected from the Pulang Pisau coal-fired power plant, Indonesia, through alkali activation followed by H₂O₂-assisted direct foaming. The effects of H₂O₂ loading (0, 2, 4, and 6 wt%) on membrane structure, surface wettability, permeability, and humic acid (HA) removal were systematically investigated. The incorporation of TiO₂ into the geopolymer matrix was confirmed by FTIR and XRD analyses. Increasing H₂O₂ loading promoted pore formation and enhanced surface hydrophilicity, with the water contact angle decreasing from 21.6° for the pristine geopolymer membrane to 15.2° for the TGH6 membrane. Membrane porosity increased progressively from 15.2% for the pristine geopolymer to 42.3% for TGH6, confirming the effectiveness of H₂O₂-assisted foaming in developing a more open porous structure. The enhanced pore structure substantially improved water permeability; however, excessive pore development resulted in reduced HA retention. The highest HA rejection of 89.2% was obtained for TGH4, whereas TGH6 exhibited higher water flux but lower HA rejection, demonstrating a clear permeability–selectivity trade-off. Among the investigated formulations, TGH4 provided the most favorable balance between water permeability and HA removal. The results demonstrate that H₂O₂-assisted direct foaming is an effective strategy for tailoring the pore structure and separation performance of TiO₂/geopolymer membranes, while simultaneously providing a waste-to-value pathway for the utilization of coal fly ash in sustainable water-treatment applications.",
       "discovery_source": "Crossref",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 10,
+      "screening_reason": "Excluded by non-target application, market/investment, or domain-specific negative terms.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Excluded"
     },
     {
       "type": "Research Paper",
@@ -166,13 +213,21 @@
       "summary_en": "Multi-material 3D inkjet printing provides a digital manufacturing route for complex electronic packaging substrates, but thermodynamic mismatch at heterogeneous interfaces and evaporation-induced defects in multiphase fluids severely restrict the forming accuracy of multilayer devices. To address these challenges, this study proposes an uninterrupted, single-platform ultraviolet–near-infrared (UV-NIR) asynchronous synergistic dual-curing 3D inkjet printing strategy for the integrated, high-precision fabrication of multilayer ceramic–polymer/metal composite green-body substrates. The results demonstrate that instantaneous 365 nm UV irradiation (≥12 s per layer) rapidly induces an abrupt rheological transition in the 20 vol% nano-Al2O3 ceramic-resin phase, effectively suppressing outward capillary flow associated with the “coffee-ring” effect and promoting proposed cross-layer radical copolymerization across oxygen-inhibited semi-cured interfaces. Simultaneously, selective millisecond-scale NIR photonic pulses drive in situ consolidation of metallic nano-silver traces without subjecting the underlying polymer-ceramic green body to prolonged bulk heating, thereby mitigating interfacial thermal stress and establishing mechanical interlocking at the heterogeneous interface. To further enhance three-dimensional geometric fidelity, a transient synergistic UV pre-curing strategy is introduced, which sharply reduces the edge-averaged dimensional deviation along the substrate movement axis (Bottom O-Y) from +0.260 ± 0.062 mm to +0.086 ± 0.035 mm (reducing the single-point maximum deviation from 0.34 mm to 0.14 mm across n = 5 measurement points). Even prior to thermal debinding and high-temperature co-firing, the as-fabricated 30-layer composite green body exhibits promising preliminary physical and electrical performance: an interfacial bond strength of 2.65 MPa, a 5-layer silver trace sheet resistance as low as 1.28 Ω/sq, and a relative permittivity of 9.45 with a dielectric loss tangent of 0.0147 at 1 MHz (preliminary thermal testing is also evaluated and discussed with respect to effective-medium bounds). This work establishes a front-end digital forming foundation and interfacial regulation framework for multi-material 3D inkjet printing of composite microelectronic substrates.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "Excluded",
       "doi": "10.3390/polym18243233",
       "journal": "Polymers",
       "abstract_original": "Multi-material 3D inkjet printing provides a digital manufacturing route for complex electronic packaging substrates, but thermodynamic mismatch at heterogeneous interfaces and evaporation-induced defects in multiphase fluids severely restrict the forming accuracy of multilayer devices. To address these challenges, this study proposes an uninterrupted, single-platform ultraviolet–near-infrared (UV-NIR) asynchronous synergistic dual-curing 3D inkjet printing strategy for the integrated, high-precision fabrication of multilayer ceramic–polymer/metal composite green-body substrates. The results demonstrate that instantaneous 365 nm UV irradiation (≥12 s per layer) rapidly induces an abrupt rheological transition in the 20 vol% nano-Al2O3 ceramic-resin phase, effectively suppressing outward capillary flow associated with the “coffee-ring” effect and promoting proposed cross-layer radical copolymerization across oxygen-inhibited semi-cured interfaces. Simultaneously, selective millisecond-scale NIR photonic pulses drive in situ consolidation of metallic nano-silver traces without subjecting the underlying polymer-ceramic green body to prolonged bulk heating, thereby mitigating interfacial thermal stress and establishing mechanical interlocking at the heterogeneous interface. To further enhance three-dimensional geometric fidelity, a transient synergistic UV pre-curing strategy is introduced, which sharply reduces the edge-averaged dimensional deviation along the substrate movement axis (Bottom O-Y) from +0.260 ± 0.062 mm to +0.086 ± 0.035 mm (reducing the single-point maximum deviation from 0.34 mm to 0.14 mm across n = 5 measurement points). Even prior to thermal debinding and high-temperature co-firing, the as-fabricated 30-layer composite green body exhibits promising preliminary physical and electrical performance: an interfacial bond strength of 2.65 MPa, a 5-layer silver trace sheet resistance as low as 1.28 Ω/sq, and a relative permittivity of 9.45 with a dielectric loss tangent of 0.0147 at 1 MHz (preliminary thermal testing is also evaluated and discussed with respect to effective-medium bounds). This work establishes a front-end digital forming foundation and interfacial regulation framework for multi-material 3D inkjet printing of composite microelectronic substrates.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 10,
+      "screening_reason": "Excluded by non-target application, market/investment, or domain-specific negative terms.",
+      "materials": [],
+      "processes": [],
+      "properties": [
+        "Dk/Permittivity",
+        "Df/Loss Tangent"
+      ],
+      "technical_relevance": "Excluded"
     },
     {
       "type": "Research Paper",
@@ -191,8 +246,15 @@
       "journal": "Polymer",
       "abstract_original": "",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 25,
+      "screening_reason": "No core technical concept found in title or available abstract. Abstract unavailable; provisional title-based assessment.",
+      "materials": [
+        "PVDF"
+      ],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Industry News",
@@ -206,11 +268,16 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "Excluded",
       "monitored_company": "Meta",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 58,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 10,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "Excluded by non-target application, market/investment, or domain-specific negative terms. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Excluded"
     },
     {
       "type": "Industry News",
@@ -224,11 +291,16 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Medium",
+      "relevance": "Low",
       "monitored_company": "TE Connectivity",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 72,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 25,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "No core technical concept found in title or available abstract. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Industry News",
@@ -242,11 +314,16 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Medium",
+      "relevance": "Excluded",
       "monitored_company": "TE Connectivity",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 72,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 10,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "Excluded by non-target application, market/investment, or domain-specific negative terms. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Excluded"
     },
     {
       "type": "Industry News",
@@ -260,11 +337,16 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "Medium",
       "monitored_company": "Meta",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 58,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 74,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "Core match in title=True, abstract=False; context matches=1. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Medium"
     },
     {
       "type": "Industry News",
@@ -281,8 +363,13 @@
       "relevance": "Low",
       "monitored_company": "Meta",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 58,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 25,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "No core technical concept found in title or available abstract. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Research Paper",
@@ -301,8 +388,13 @@
       "journal": "Journal of Radio Electronics",
       "abstract_original": "Currently, there is a problem with measuring the complex dielectric and magnetic permeabilities of materials over a wide band at low frequencies. Existing methods have various limitations and low measurement accuracy. The article proposes and tests a pulse method that makes it possible to obtain the values of the electrodynamic parameters of the studied powdered material in the frequency range from 20 to 400 MHz. The use of a strip transmission line in combination with pulse probing and subsequent data processing using local regression methods makes it possible to implement a relatively simple method for measuring electrodynamic parameters over a wide frequency range. At the same time, a small amount of the material under study is required for the measurement. The results obtained in the article confirm the effectiveness of the proposed method for determining the electrodynamic parameters of materials in pulsed mode.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 25,
+      "screening_reason": "No core technical concept found in title or available abstract.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Industry News",
@@ -316,11 +408,16 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Medium",
+      "relevance": "Low",
       "monitored_company": "TE Connectivity",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 72,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 25,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "No core technical concept found in title or available abstract. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Research Paper",
@@ -334,13 +431,21 @@
       "summary_en": "Abstract Linear polylactic acid (PLA) suffers from insufficient melt elasticity and poor foaming stability, which limits its processability in foam extrusion and other melt-shaping operations. To address this, the present work investigates how the surface Lewis acidity of nano-γ-Fe2O3 governs the transesterification reaction between PLA and trimethylolpropane triacrylate (TMPTA) during melt processing, and compares two Fe2O3 systems: unmodified N–Fe2O3 with exposed Fe3+ sites and aminated SAN-Fe2O3 with amino-masked Fe3+ sites. The results show that the strong Lewis acidity of exposed Fe3+ activates PLA ester bonds toward both transesterification and chain scission, so that branching and degradation proceed as coupled competing processes rather than as a single dominant pathway; the rheological response indicates that chain recombination outweighs scission in the unmodified system, whereas amino masking shifts the balance toward degradation. Amino surface modification reduces catalytic activity but improves nanoparticle dispersion and interfacial compatibility. Consequently, the two systems follow distinctly different pathways along the branching–degradation continuum: N–Fe2O3 produces higher melt elasticity and greater foam expansion due to stronger chain entanglement, despite agglomeration, whereas SAN-Fe2O3 yields finer, more uniformly distributed cells but lower melt strength. Acid–base hydrolysis tests confirm that both Fe2O3 systems accelerate degradation, with the aminated system showing faster kinetics due to lower matrix molecular weight. This work demonstrates that Lewis acid strength, rather than mere catalyst presence, is the key variable determining the position of the system along the branching–degradation continuum, providing a rational basis for catalyst design in PLA topological modification and controlled degradation.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "High",
       "doi": "10.1021/acsapm.6c03597",
       "journal": "ACS Applied Polymer Materials",
       "abstract_original": "Abstract Linear polylactic acid (PLA) suffers from insufficient melt elasticity and poor foaming stability, which limits its processability in foam extrusion and other melt-shaping operations. To address this, the present work investigates how the surface Lewis acidity of nano-γ-Fe2O3 governs the transesterification reaction between PLA and trimethylolpropane triacrylate (TMPTA) during melt processing, and compares two Fe2O3 systems: unmodified N–Fe2O3 with exposed Fe3+ sites and aminated SAN-Fe2O3 with amino-masked Fe3+ sites. The results show that the strong Lewis acidity of exposed Fe3+ activates PLA ester bonds toward both transesterification and chain scission, so that branching and degradation proceed as coupled competing processes rather than as a single dominant pathway; the rheological response indicates that chain recombination outweighs scission in the unmodified system, whereas amino masking shifts the balance toward degradation. Amino surface modification reduces catalytic activity but improves nanoparticle dispersion and interfacial compatibility. Consequently, the two systems follow distinctly different pathways along the branching–degradation continuum: N–Fe2O3 produces higher melt elasticity and greater foam expansion due to stronger chain entanglement, despite agglomeration, whereas SAN-Fe2O3 yields finer, more uniformly distributed cells but lower melt strength. Acid–base hydrolysis tests confirm that both Fe2O3 systems accelerate degradation, with the aminated system showing faster kinetics due to lower matrix molecular weight. This work demonstrates that Lewis acid strength, rather than mere catalyst presence, is the key variable determining the position of the system along the branching–degradation continuum, providing a rational basis for catalyst design in PLA topological modification and controlled degradation.",
       "discovery_source": "Crossref",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 88,
+      "screening_reason": "Core match in title=True, abstract=True; context matches=1.",
+      "materials": [],
+      "processes": [
+        "Physical Foaming",
+        "Extrusion"
+      ],
+      "properties": [],
+      "technical_relevance": "High"
     },
     {
       "type": "Industry News",
@@ -354,11 +459,16 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Medium",
+      "relevance": "Excluded",
       "monitored_company": "TE Connectivity",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 82,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 10,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "Excluded by non-target application, market/investment, or domain-specific negative terms. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Excluded"
     },
     {
       "type": "Research Paper",
@@ -377,8 +487,15 @@
       "journal": "Research Square",
       "abstract_original": "Spinel ferrites (MFe₂O₄) are widely combined with polymers, but the magnetic and dielectric behaviour of the composites depends on whether the polymer is coordinately bonded to the particle surface or only mixed with it. This review surveys 103 sources and grades 23 ferrite–polymer and ferrite–ligand studies by the strength of their evidence for interfacial bonding: 3 (13%) report element-specific spectroscopy such as X-ray photoelectron spectroscopy, 8 (35%) rely on vibrational band shifts, 11 (48%) assert or infer bonding from morphology, and 1 (4%) finds none. Quantitative binding data come mainly from ligand-on-iron-oxide studies, with adsorption energies of − 0.55 to − 1.8 eV and a carboxylate stretch separation of 196 cm⁻¹ for bridging oleate. In nine comparisons of coated and uncoated cores, saturation magnetisation (Ms) retained 41 to 97% of the uncoated value, and six clustered at 83 to 86%, in line with the 81% expected from dilution in the one case normalised by thermogravimetry (86% observed). Surface spin layers are 0.2–0.8 nm thick with canting angles of 12° to 38°, but they have not been measured under polymer shells. Reflection loss reaches − 54.3 dB at 6.8 mm, and total shielding effectiveness reaches 71.3 dB at 0.5 mm in ternary composites with graphene oxide, yet permittivity trends depend on the matrix: ε′ rises from 3.0 to 4.3 in polyimide with 10–40 wt% ferrite, whereas conductivity falls in polypyrrole. No study compares bonded and mixed interfaces at fixed composition. We propose a minimum evidence standard and reporting checklist that would allow interfacial coordination to be linked quantitatively to magnetic and dielectric response.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 25,
+      "screening_reason": "No core technical concept found in title or available abstract.",
+      "materials": [],
+      "processes": [],
+      "properties": [
+        "Dk/Permittivity"
+      ],
+      "technical_relevance": "Low"
     },
     {
       "type": "Research Paper",
@@ -392,13 +509,18 @@
       "summary_en": "Abstract The development of biobased thermoplastic elastomer (TPEE) foams is important for the green transformation of the polymer industry. However, insufficient melt strength of biobased TPEE during supercritical foaming causes severe cell collapse and unstable cellular structures. Chain extension or chemical cross-linking can improve the foaming performance but introduces irreversible structures, compromising melt reprocessability. In this study, a recyclable supercritical foaming strategy was proposed by incorporating biobased itaconate rubber (ITBR) into biobased TPEE. The thermodynamic compatibility between ITBR and TPEE, originating from the polar ester groups in their molecular chains, enabled the construction of a physical entanglement network to enhance the melt viscoelasticity and stabilize the foaming process without sacrificing the thermoplastic nature of the material. The effects of ITBR incorporation on the phase morphology, crystallization behavior, rheological properties, and foaming performance of the blends were systematically investigated. Furthermore, the evolution of structural and mechanical properties during multiple high-temperature reprocessing and refabrication cycles was elucidated. The results demonstrated that the introduction of ITBR effectively enhanced the melt strength of TPEE and suppressed the cell collapse during supercritical foaming. TPEE/ITBR blend foams with densities as low as 0.1 g/cm3 were successfully fabricated. At a foam density of 0.11 g/cm3 and zero reprocessing cycles, increasing the ITBR content reduced the relative compression permanent deformation from 49% for the neat TPEE foam to 42% for the TPEE/ITBR (5:5) foam, while maintaining a rebound resilience of approximately 63%. After five repeated reprocessing cycles, the TPEE/ITBR (7:3) foam retained a tear strength of 51 N/mm with a performance loss of less than 17%. These results demonstrate reliable reprocessing cycle and refoaming capability, providing a feasible route toward sustainable, high-biobased-content elastomer foams with excellent foaming performance and repeated recyclability.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "High",
       "doi": "10.1021/acs.iecr.6c05307",
       "journal": "Industrial &amp; Engineering\nChemistry Research",
       "abstract_original": "Abstract The development of biobased thermoplastic elastomer (TPEE) foams is important for the green transformation of the polymer industry. However, insufficient melt strength of biobased TPEE during supercritical foaming causes severe cell collapse and unstable cellular structures. Chain extension or chemical cross-linking can improve the foaming performance but introduces irreversible structures, compromising melt reprocessability. In this study, a recyclable supercritical foaming strategy was proposed by incorporating biobased itaconate rubber (ITBR) into biobased TPEE. The thermodynamic compatibility between ITBR and TPEE, originating from the polar ester groups in their molecular chains, enabled the construction of a physical entanglement network to enhance the melt viscoelasticity and stabilize the foaming process without sacrificing the thermoplastic nature of the material. The effects of ITBR incorporation on the phase morphology, crystallization behavior, rheological properties, and foaming performance of the blends were systematically investigated. Furthermore, the evolution of structural and mechanical properties during multiple high-temperature reprocessing and refabrication cycles was elucidated. The results demonstrated that the introduction of ITBR effectively enhanced the melt strength of TPEE and suppressed the cell collapse during supercritical foaming. TPEE/ITBR blend foams with densities as low as 0.1 g/cm3 were successfully fabricated. At a foam density of 0.11 g/cm3 and zero reprocessing cycles, increasing the ITBR content reduced the relative compression permanent deformation from 49% for the neat TPEE foam to 42% for the TPEE/ITBR (5:5) foam, while maintaining a rebound resilience of approximately 63%. After five repeated reprocessing cycles, the TPEE/ITBR (7:3) foam retained a tear strength of 51 N/mm with a performance loss of less than 17%. These results demonstrate reliable reprocessing cycle and refoaming capability, providing a feasible route toward sustainable, high-biobased-content elastomer foams with excellent foaming performance and repeated recyclability.",
       "discovery_source": "Crossref",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 88,
+      "screening_reason": "Core match in title=True, abstract=True; context matches=1.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "High"
     },
     {
       "type": "Industry News",
@@ -412,11 +534,16 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Medium",
+      "relevance": "Low",
       "monitored_company": "TE Connectivity",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 72,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 25,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "No core technical concept found in title or available abstract. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Industry News",
@@ -430,11 +557,16 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Medium",
+      "relevance": "Low",
       "monitored_company": "Amphenol",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 82,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 25,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "No core technical concept found in title or available abstract. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Industry News",
@@ -451,8 +583,13 @@
       "relevance": "Low",
       "monitored_company": "Meta",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 58,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 25,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "No core technical concept found in title or available abstract. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Research Paper",
@@ -471,8 +608,15 @@
       "journal": "Radiophysics and Quantum Electronics",
       "abstract_original": "",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 25,
+      "screening_reason": "No core technical concept found in title or available abstract. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [
+        "Dk/Permittivity"
+      ],
+      "technical_relevance": "Low"
     },
     {
       "type": "Research Paper",
@@ -486,13 +630,18 @@
       "summary_en": "Maintaining high distillate water quality in multi-stage flash (MSF) desalination remains challenging under high-temperature and high-concentration conditions that promote inorganic scaling and foaming. This study optimises antiscalant–antifoam treatment strategies to mitigate these effects and enhance distillate quality. Commercial formulations (Be1-5 and Sc1-7) were evaluated through feedwater chemistry analysis, physicochemical and structural characterisation (XRF, FTIR, SEM–EDX), and performance testing under representative MSF conditions. Scaling propensity was governed primarily by multivalent ions rather than by bulk salinity, with deposits dominated by Ca (32.10–32.30%), Mg, and Fe, indicating concurrent mineral scaling and inlet-side corrosion. Antiscalants were identified as polyacrylate-based polymers functionalised with carboxylate, phosphonate, and sulfonate groups, while antifoams consisted mainly of EO/PO polyoxyalkylene chains. Optimisation results show that effective control occurs within formulation-specific concentration windows rather than at maximum dosage. Sc1, Sc7, and Sc6 exhibit optimal performance at 4–6 ppm, maintaining near-neutral pH (≈5.8–7.6), low total dissolved solids (<10 mg L⁻¹), low conductivity (<10 µS cm⁻¹), and high resistivity (>150 kΩ·cm). In contrast, Sc2 and Sc4 exhibit strong sensitivity to overdosing, with concentrations ≥5 ppm leading to excessive ionic dispersion and elevated conductivity (>80 µS cm⁻¹). The addition of Antifoam at 0.12 ppm suppresses foam-induced entrainment but cannot offset improper antiscalant dosing. The optimal composition is identified as Sc7: Be5 (5:0.12 ppm), which provides low ionic content, a stable pH, and a broad operational window. These findings establish a structure–chemistry–performance framework for optimising chemical treatment in water desalination.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "High",
       "doi": "10.35208/ertjournal.399",
       "journal": "Environmental Research and Technology",
       "abstract_original": "Maintaining high distillate water quality in multi-stage flash (MSF) desalination remains challenging under high-temperature and high-concentration conditions that promote inorganic scaling and foaming. This study optimises antiscalant–antifoam treatment strategies to mitigate these effects and enhance distillate quality. Commercial formulations (Be1-5 and Sc1-7) were evaluated through feedwater chemistry analysis, physicochemical and structural characterisation (XRF, FTIR, SEM–EDX), and performance testing under representative MSF conditions. Scaling propensity was governed primarily by multivalent ions rather than by bulk salinity, with deposits dominated by Ca (32.10–32.30%), Mg, and Fe, indicating concurrent mineral scaling and inlet-side corrosion. Antiscalants were identified as polyacrylate-based polymers functionalised with carboxylate, phosphonate, and sulfonate groups, while antifoams consisted mainly of EO/PO polyoxyalkylene chains. Optimisation results show that effective control occurs within formulation-specific concentration windows rather than at maximum dosage. Sc1, Sc7, and Sc6 exhibit optimal performance at 4–6 ppm, maintaining near-neutral pH (≈5.8–7.6), low total dissolved solids (<10 mg L⁻¹), low conductivity (<10 µS cm⁻¹), and high resistivity (>150 kΩ·cm). In contrast, Sc2 and Sc4 exhibit strong sensitivity to overdosing, with concentrations ≥5 ppm leading to excessive ionic dispersion and elevated conductivity (>80 µS cm⁻¹). The addition of Antifoam at 0.12 ppm suppresses foam-induced entrainment but cannot offset improper antiscalant dosing. The optimal composition is identified as Sc7: Be5 (5:0.12 ppm), which provides low ionic content, a stable pH, and a broad operational window. These findings establish a structure–chemistry–performance framework for optimising chemical treatment in water desalination.",
       "discovery_source": "Crossref",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 88,
+      "screening_reason": "Core match in title=True, abstract=True; context matches=1.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "High"
     },
     {
       "type": "Industry News",
@@ -509,8 +658,13 @@
       "relevance": "Low",
       "monitored_company": "NVIDIA",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 58,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 25,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "No core technical concept found in title or available abstract. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Industry News",
@@ -524,11 +678,16 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Medium",
+      "relevance": "Excluded",
       "monitored_company": "TE Connectivity",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 72,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 10,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "Excluded by non-target application, market/investment, or domain-specific negative terms. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Excluded"
     },
     {
       "type": "Research Paper",
@@ -542,13 +701,18 @@
       "summary_en": "Abstract Polymer foams are widely used in strategic fields such as packaging and aerospace due to their lightweight features and high specific strength. Polymethyl methacrylate (PMMA) has high surface hardness, good dimensional stability and excellent weather resistance. Foaming modification of PMMA has therefore become a research focus in the field of polymer materials. In this work, PMMA/nanocellulose (NC) composite foams were fabricated using supercritical CO 2 technology with varied NC mass fractions. Meanwhile, pristine PMMA was employed to identify the optimal foaming window by evaluating the influences of saturation temperature and pressure. With the increase in short nanocellulose (NC‐S) content, the compressive modulus of composite foams shows an overall upward trend, while the shear modulus increases monotonically. At an NC‐S content of 2.0 wt%, the compressive modulus and shear modulus reach 2.33 MPa and 5.93 MPa, which are 596% and 129% respectively higher than those of PMMA foam. By comparison, PMMA foams reinforced with long nanocellulose (NC‐L) display a nonmonotonic mechanical evolution. At an NC‐L content of 1.0 wt%, the initial compressive modulus and shear storage modulus reached their highest values of 3.61 MPa and 7.20 MPa, respectively, corresponding to increases of approximately 978% and 178% relative to those of neat PMMA foam. During cyclic compression, M1.0L exhibits the highest dissipated energy density in the first cycle, whereas M2.0S exhibits the highest values during cycles 2–20. Accordingly, both the aspect ratio and concentration of NC exert remarkable influences on the mechanical response. The observed relationships between cellular structure and mechanical response provide guidance for selecting NC aspect ratio and loading in the design of PMMA composite foams. © 2026 Society of Chemical Industry.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "High",
       "doi": "10.1002/pi.70239",
       "journal": "Polymer International",
       "abstract_original": "Abstract Polymer foams are widely used in strategic fields such as packaging and aerospace due to their lightweight features and high specific strength. Polymethyl methacrylate (PMMA) has high surface hardness, good dimensional stability and excellent weather resistance. Foaming modification of PMMA has therefore become a research focus in the field of polymer materials. In this work, PMMA/nanocellulose (NC) composite foams were fabricated using supercritical CO 2 technology with varied NC mass fractions. Meanwhile, pristine PMMA was employed to identify the optimal foaming window by evaluating the influences of saturation temperature and pressure. With the increase in short nanocellulose (NC‐S) content, the compressive modulus of composite foams shows an overall upward trend, while the shear modulus increases monotonically. At an NC‐S content of 2.0 wt%, the compressive modulus and shear modulus reach 2.33 MPa and 5.93 MPa, which are 596% and 129% respectively higher than those of PMMA foam. By comparison, PMMA foams reinforced with long nanocellulose (NC‐L) display a nonmonotonic mechanical evolution. At an NC‐L content of 1.0 wt%, the initial compressive modulus and shear storage modulus reached their highest values of 3.61 MPa and 7.20 MPa, respectively, corresponding to increases of approximately 978% and 178% relative to those of neat PMMA foam. During cyclic compression, M1.0L exhibits the highest dissipated energy density in the first cycle, whereas M2.0S exhibits the highest values during cycles 2–20. Accordingly, both the aspect ratio and concentration of NC exert remarkable influences on the mechanical response. The observed relationships between cellular structure and mechanical response provide guidance for selecting NC aspect ratio and loading in the design of PMMA composite foams. © 2026 Society of Chemical Industry.",
       "discovery_source": "Crossref",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 88,
+      "screening_reason": "Core match in title=True, abstract=True; context matches=1.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "High"
     },
     {
       "type": "Industry News",
@@ -562,11 +726,16 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Medium",
+      "relevance": "Low",
       "monitored_company": "TE Connectivity",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 82,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 25,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "No core technical concept found in title or available abstract. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Research Paper",
@@ -585,8 +754,13 @@
       "journal": "Journal of Infrared Millimeter and Terahertz Waves",
       "abstract_original": "Horn antennas have fixed radiation patterns. We show that a 3D-printed dielectric lens mounted directly on the horn aperture can change that pattern, and that the lens curvature determines how the beam is modified. For a 35 GHz conical horn with a 46 mm aperture, the radiation pattern was first simulated for 24 plano-convex lenses with curvature diameters from 50 to 450 mm. The beamwidth and on-axis response do not change monotonically with curvature: the beam first narrows and the on-axis response rises as the lens is flattened, and both reach their best values for curvature diameters between about 70 and 100 mm, before the beam broadens again and the response falls back toward the horn-only values. Five lenses with curvature diameters of 50, 70, 100, 300, and 450 mm were then printed from PETG and measured. The 70 mm lens gives the narrowest measured beam, with a half-power beamwidth of 15.78° compared with 18.30° for the bare horn, and the highest on-axis response, nearly twice that of the horn-only reference; the 100 mm lens is close behind. The measurements follow the trend of the simulation, although the simulation predicts a narrower beam and a larger increase in on-axis response than is measured for all but the 50 mm lens; these differences are attributed to the approximate axisymmetric model with a circular feed and to the idealized lens geometry.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 25,
+      "screening_reason": "No core technical concept found in title or available abstract.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Research Paper",
@@ -600,13 +774,21 @@
       "summary_en": "Dynamic electrowetting of conducting droplets under mechanical deformation is conventionally modeled as a quasistatic variable-capacitance system, in which the electrical response is assumed to be governed solely by the evolution of the droplet–electrode contact area. Under the assumption of instantaneous charge equilibration, this framework successfully describes the cyclic steady-state electromechanical response of the system. However, whether quasistatic droplet deformation necessarily implies an instantaneous interfacial electrical response remains unclear. Here, the transient electrowetting response of mercury droplets confined between a polymeric dielectric-coated electrode (PTFE or PVDF) and an opposing copper electrode is investigated under periodic mechanical excitation with multiple waveforms at 2 Hz. The measured contact area and the corresponding capacitance evolve nearly sinusoidally and agree closely with predictions from instantaneous surface-energy minimization, confirming that the liquid-interface mechanics remain quasistatic. In contrast, the measured transient current and instantaneous electrical power exhibit pronounced asymmetric excitation and relaxation phases that are independent of the excitation waveform, demonstrating that transient charge evolution cannot be inferred from the instantaneous geometric capacitance alone. This transient behavior is phenomenologically interpreted using constituent first-order interfacial dielectric charge relaxation kinetics, indicating that the measured current arises from slow dielectric charging followed by dielectric relaxation over the time scale of the imposed periodic mechanical oscillations during discharging. These findings establish that transient electrowetting is governed by the coupled interplay of droplet electrohydrodynamics and dielectric interfacial polarization, requiring a constitutive description beyond quasistatic variable-capacitance models based solely on contact-line dynamics.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "Medium",
       "doi": "10.1021/acs.langmuir.6c05072",
       "journal": "Langmuir",
       "abstract_original": "Dynamic electrowetting of conducting droplets under mechanical deformation is conventionally modeled as a quasistatic variable-capacitance system, in which the electrical response is assumed to be governed solely by the evolution of the droplet–electrode contact area. Under the assumption of instantaneous charge equilibration, this framework successfully describes the cyclic steady-state electromechanical response of the system. However, whether quasistatic droplet deformation necessarily implies an instantaneous interfacial electrical response remains unclear. Here, the transient electrowetting response of mercury droplets confined between a polymeric dielectric-coated electrode (PTFE or PVDF) and an opposing copper electrode is investigated under periodic mechanical excitation with multiple waveforms at 2 Hz. The measured contact area and the corresponding capacitance evolve nearly sinusoidally and agree closely with predictions from instantaneous surface-energy minimization, confirming that the liquid-interface mechanics remain quasistatic. In contrast, the measured transient current and instantaneous electrical power exhibit pronounced asymmetric excitation and relaxation phases that are independent of the excitation waveform, demonstrating that transient charge evolution cannot be inferred from the instantaneous geometric capacitance alone. This transient behavior is phenomenologically interpreted using constituent first-order interfacial dielectric charge relaxation kinetics, indicating that the measured current arises from slow dielectric charging followed by dielectric relaxation over the time scale of the imposed periodic mechanical oscillations during discharging. These findings establish that transient electrowetting is governed by the coupled interplay of droplet electrohydrodynamics and dielectric interfacial polarization, requiring a constitutive description beyond quasistatic variable-capacitance models based solely on contact-line dynamics.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 66,
+      "screening_reason": "Core match in title=False, abstract=True; context matches=1.",
+      "materials": [
+        "PTFE",
+        "PVDF"
+      ],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Medium"
     },
     {
       "type": "Research Paper",
@@ -625,8 +807,13 @@
       "journal": "Journal of Water Process Engineering",
       "abstract_original": "",
       "discovery_source": "Crossref",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 65
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 74,
+      "screening_reason": "Core match in title=True, abstract=False; context matches=1. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Medium"
     },
     {
       "type": "Research Paper",
@@ -640,13 +827,18 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "Excluded",
       "doi": "10.1016/j.cscee.2026.101520",
       "journal": "Case Studies in Chemical and Environmental Engineering",
       "abstract_original": "",
       "discovery_source": "Crossref",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 10,
+      "screening_reason": "Excluded by non-target application, market/investment, or domain-specific negative terms. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Excluded"
     },
     {
       "type": "Research Paper",
@@ -660,13 +852,20 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "Medium",
       "doi": "10.1016/j.est.2026.125068",
       "journal": "Journal of Energy Storage",
       "abstract_original": "",
       "discovery_source": "Crossref",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 74,
+      "screening_reason": "Core match in title=True, abstract=False; context matches=1. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [
+        "Physical Foaming"
+      ],
+      "properties": [],
+      "technical_relevance": "Medium"
     },
     {
       "type": "Research Paper",
@@ -680,13 +879,18 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "Medium",
       "doi": "10.1016/j.pes.2026.100392",
       "journal": "Progress in Engineering Science",
       "abstract_original": "",
       "discovery_source": "Crossref",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 74,
+      "screening_reason": "Core match in title=True, abstract=False; context matches=1. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Medium"
     },
     {
       "type": "Research Paper",
@@ -705,8 +909,13 @@
       "journal": "The Journal of Supercritical Fluids",
       "abstract_original": "",
       "discovery_source": "Crossref",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 35,
+      "screening_reason": "Core keyword found, but no matching material, process, test, or application context. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Industry News",
@@ -720,11 +929,16 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "Excluded",
       "monitored_company": "Chemours",
       "discovery_source": "Google News RSS (search index, not official company feed)",
-      "relevance_score": 48,
-      "screening_note": "title-based heuristic; source content not yet verified"
+      "relevance_score": 10,
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "screening_reason": "Excluded by non-target application, market/investment, or domain-specific negative terms. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Excluded"
     },
     {
       "type": "Research Paper",
@@ -738,13 +952,23 @@
       "summary_en": "This study used the solution casting approach to successfully fabricate flexible BiFeO₃ (BFO)/ polyvinylidene fluoride (PVDF) nanocomposite films containing 1–5 wt% of BFO. To illuminate the influence of BFO inclusion on the structural, molecular, morphological, and dielectric attributes of the polymer matrix PVDF, BFO/PVDF nanocomposites are analyzed. X-ray diffraction (XRD), scanning electron microscopy (SEM), and Fourier-transform infrared (FTIR) spectroscopy are employed to characterize composites formed by incorporating BFO nanoparticles into PVDF at various filler concentrations. Measurements of frequency-dependent dielectric done to study the dielectric properties of synthesized nanocomposites. Sol-gel method was used to create BFO nanoparticles and subsequently calcined at 650°C. Crystalline rhombohedral perovskite structure of BFO was verified via XRD analysis. FT-IR analysis revealed concentration-dependent changes in local vibrational environment of PVDF. SEM observations revealed progressive changes in composite morphology as the BFO content increased, indicating an expansion of heterogeneous ceramic-polymer interfacial region. Dielectric measurements clearly demonstrated that the response was dependent on both concentration and frequency. Relative permittivity increased from approximately 3.07 for 1 wt% BFO to 32.28 for 5 wt% BFO at low-frequency end. Within same concentration range, low-frequency dielectric loss tangent increased from approximately 0.070 to 0.339. Relative permittivity decreased with increasing frequency, whereas loss tangent decreased initially and showed a subsequent increase at higher frequencies for several compositions. Through combined effects of ceramic polarization, filler-polymer interfacial interactions, and heterogeneous interfacial polarization, incorporation of BFO successfully modulates the dielectric response of PVDF—as evidenced by structural, molecular, morphological, and dielectric results. Thus, within measured frequency range, these composites could be regarded as adjustable dielectric materials.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "Medium",
       "doi": "10.21203/rs.3.rs-11160261/v1",
       "journal": "Research Square",
       "abstract_original": "This study used the solution casting approach to successfully fabricate flexible BiFeO₃ (BFO)/ polyvinylidene fluoride (PVDF) nanocomposite films containing 1–5 wt% of BFO. To illuminate the influence of BFO inclusion on the structural, molecular, morphological, and dielectric attributes of the polymer matrix PVDF, BFO/PVDF nanocomposites are analyzed. X-ray diffraction (XRD), scanning electron microscopy (SEM), and Fourier-transform infrared (FTIR) spectroscopy are employed to characterize composites formed by incorporating BFO nanoparticles into PVDF at various filler concentrations. Measurements of frequency-dependent dielectric done to study the dielectric properties of synthesized nanocomposites. Sol-gel method was used to create BFO nanoparticles and subsequently calcined at 650°C. Crystalline rhombohedral perovskite structure of BFO was verified via XRD analysis. FT-IR analysis revealed concentration-dependent changes in local vibrational environment of PVDF. SEM observations revealed progressive changes in composite morphology as the BFO content increased, indicating an expansion of heterogeneous ceramic-polymer interfacial region. Dielectric measurements clearly demonstrated that the response was dependent on both concentration and frequency. Relative permittivity increased from approximately 3.07 for 1 wt% BFO to 32.28 for 5 wt% BFO at low-frequency end. Within same concentration range, low-frequency dielectric loss tangent increased from approximately 0.070 to 0.339. Relative permittivity decreased with increasing frequency, whereas loss tangent decreased initially and showed a subsequent increase at higher frequencies for several compositions. Through combined effects of ceramic polarization, filler-polymer interfacial interactions, and heterogeneous interfacial polarization, incorporation of BFO successfully modulates the dielectric response of PVDF—as evidenced by structural, molecular, morphological, and dielectric results. Thus, within measured frequency range, these composites could be regarded as adjustable dielectric materials.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 66,
+      "screening_reason": "Core match in title=False, abstract=True; context matches=1.",
+      "materials": [
+        "PVDF"
+      ],
+      "processes": [],
+      "properties": [
+        "Dk/Permittivity",
+        "Df/Loss Tangent"
+      ],
+      "technical_relevance": "Medium"
     },
     {
       "type": "Research Paper",
@@ -758,13 +982,18 @@
       "summary_en": "Lightweight polymer foams capable of mitigating electromagnetic interference (EMI) are sought for next‐generation electronics, transport, and construction, yet scalable routes based on commodity polymers remain limited. In this work, polystyrene (PS) foam‐based composites containing graphite or thermally expanded graphite exfoliated into few‐layer graphene nanosheets (EG therm.exp) were fabricated on a semi‐industrial line using conventional CO 2 foaming and characterized by SEM, FTIR‐ATR, TGA/DSC, four‐probe conductivity, and EMI measurements. SEM revealed closed‐cell structures with broadened cell‐size distributions and preferential localization of EG therm.exp at PS bead interfaces, while TGA/DSC showed 10°C–20°C increases in degradation temperatures, indicating improved thermal stability due to the incorporation of graphene nanoparticles into the polymer walls of the foam. Electrical conductivity increased from 1.77 × 10 −5 S m −1 for neat PS to 3.19 × 10 −5 and 2.49 × 10 −5 S m −1 for PS/graphite and PS/EG therm.exp, respectively. These results demonstrate that carbon‐based fillers can simultaneously enhance the thermal stability, conductivity, and EMI response of PS foams, providing a scalable platform for further microstructural and compositional development toward higher‐performance EMI shields.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "High",
       "doi": "10.1002/pen.70945",
       "journal": "Polymer Engineering and Science",
       "abstract_original": "Lightweight polymer foams capable of mitigating electromagnetic interference (EMI) are sought for next‐generation electronics, transport, and construction, yet scalable routes based on commodity polymers remain limited. In this work, polystyrene (PS) foam‐based composites containing graphite or thermally expanded graphite exfoliated into few‐layer graphene nanosheets (EG therm.exp) were fabricated on a semi‐industrial line using conventional CO 2 foaming and characterized by SEM, FTIR‐ATR, TGA/DSC, four‐probe conductivity, and EMI measurements. SEM revealed closed‐cell structures with broadened cell‐size distributions and preferential localization of EG therm.exp at PS bead interfaces, while TGA/DSC showed 10°C–20°C increases in degradation temperatures, indicating improved thermal stability due to the incorporation of graphene nanoparticles into the polymer walls of the foam. Electrical conductivity increased from 1.77 × 10 −5 S m −1 for neat PS to 3.19 × 10 −5 and 2.49 × 10 −5 S m −1 for PS/graphite and PS/EG therm.exp, respectively. These results demonstrate that carbon‐based fillers can simultaneously enhance the thermal stability, conductivity, and EMI response of PS foams, providing a scalable platform for further microstructural and compositional development toward higher‐performance EMI shields.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 88,
+      "screening_reason": "Core match in title=True, abstract=True; context matches=1.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "High"
     },
     {
       "type": "Research Paper",
@@ -783,8 +1012,17 @@
       "journal": "Optical Materials Express",
       "abstract_original": "Stereolithography (SLA) additive manufacturing (AM) is an emerging technique for fabricating terahertz (THz) complex quasi-optical components at low-cost. However, most photopolymers exhibit significant absorption losses, limiting the performance of SLA-produced quasi-optics. Cyclic Olefin Resin (COR) was identified as a promising alternative owing to its formulation of olefinic monomers highly transparent to THz radiation. SLA-fabricated COR samples were characterized from 0.5 to 6 THz using time-domain spectroscopy. Gyroid lattices were printed to assess the feasibility of sub-wavelength features at 1 THz. Additionally, plano-convex and Fresnel lenses were manufactured and evaluated using a THz quantum cascade laser (QCL) system. COR exhibited an absorption coefficient of (3.96 ± 0.01) cm –1 at 1 THz, increasing to (11.29 ± 0.39) cm –1 at 6 THz, substantially lower than conventional photopolymers, which exceed 60 cm –1 at 2 THz. Gyroid lattices demonstrated reproducible features, while the lenses operated efficiently at 3.4 THz. COR was shown to be considerably more transparent to THz radiation than standard photopolymers, enabling the fabrication of efficient quasi-optics using low-cost SLA systems, improving accessibility of bespoke THz optical components.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 25,
+      "screening_reason": "No core technical concept found in title or available abstract.",
+      "materials": [
+        "COC"
+      ],
+      "processes": [
+        "Quasi-optical Measurement"
+      ],
+      "properties": [],
+      "technical_relevance": "Low"
     },
     {
       "type": "Research Paper",
@@ -798,13 +1036,21 @@
       "summary_en": "This study presents a novel strategy for fabricating multifunctional silicone rubber foam with low dielectric constant and excellent cushioning properties by incorporating surface fluorinated hollow microspheres. Thermally expandable microspheres (TEMs) were firstly modified with 3,3,3‐(trifluoropropyl) trimethoxysilane (TFPS) by the bridge of γ‐aminopropyl triethoxysilane (KH550). The effects of pH and TFPS dosage on fluorine content on the surface of the obtained fluorinated and silane‐modified TEMs (F‐TEMs) were investigated. When F‐TEMs were added into room‐temperature‐vulcanized silicone rubber (RTV) and served as both foaming agents and dielectric modifiers, the obtained fluorinated silicone rubber foam (FSR foam) showed a uniform closed‐cell structure with enhanced interfacial compatibility. Based on the optimized fluorine content and addition of F‐TEMs, the low dielectric constant of 2.51 and the dielectric loss of 0.066 at 10 Hz, excellent cushion property, low density, and good thermal stability of the composite foam were achieved simultaneously. This work provides a scalable and efficient approach to developing multifunctional polymer foams suitable for high‐frequency electronics, aerospace, and wearable devices.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "High",
       "doi": "10.1002/pen.70389",
       "journal": "Polymer Engineering and Science",
       "abstract_original": "This study presents a novel strategy for fabricating multifunctional silicone rubber foam with low dielectric constant and excellent cushioning properties by incorporating surface fluorinated hollow microspheres. Thermally expandable microspheres (TEMs) were firstly modified with 3,3,3‐(trifluoropropyl) trimethoxysilane (TFPS) by the bridge of γ‐aminopropyl triethoxysilane (KH550). The effects of pH and TFPS dosage on fluorine content on the surface of the obtained fluorinated and silane‐modified TEMs (F‐TEMs) were investigated. When F‐TEMs were added into room‐temperature‐vulcanized silicone rubber (RTV) and served as both foaming agents and dielectric modifiers, the obtained fluorinated silicone rubber foam (FSR foam) showed a uniform closed‐cell structure with enhanced interfacial compatibility. Based on the optimized fluorine content and addition of F‐TEMs, the low dielectric constant of 2.51 and the dielectric loss of 0.066 at 10 Hz, excellent cushion property, low density, and good thermal stability of the composite foam were achieved simultaneously. This work provides a scalable and efficient approach to developing multifunctional polymer foams suitable for high‐frequency electronics, aerospace, and wearable devices.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 88,
+      "screening_reason": "Core match in title=True, abstract=True; context matches=1.",
+      "materials": [],
+      "processes": [],
+      "properties": [
+        "Dk/Permittivity",
+        "Df/Loss Tangent"
+      ],
+      "technical_relevance": "High"
     },
     {
       "type": "Research Paper",
@@ -818,13 +1064,20 @@
       "summary_en": "High-speed electrical wireline links, spanning Serializer/Deserializer backplanes and cables, chip-to-chip and die-to-die interfaces, wide-parallel single-ended (SE) buses, and simultaneous-bidirectional (SBD) buses, increasingly operate under severe insertion loss, long channel memory, and strong multi-lane interference. Equalization is therefore a central enabler for reliable symbol recovery in the presence of inter-symbol interference (ISI), echo, and near-/far-end crosstalk. This review synthesizes recent principles, architectures, and silicon-proven implementations of wireline equalizers with an emphasis on practical hardware constraints. It further organizes key research trajectories in high-speed wireline communications across three domains: (i) Time-domain equalization and detection for ISI-limited channels, spanning feed-forward equalizers, latency-relaxed decision-feedback equalization architectures that mitigate stringent feedback-loop constraints, and partial-response signaling combined with reduced-complexity maximum-likelihood sequence detection to enhance resilience against extended channel memory. (ii) Advanced modulation and frequency-domain processing, marking the transition from conventional 4-level pulse-amplitude modulation toward higher-order constellations and multicarrier techniques, notably discrete multitone and orthogonal frequency-division multiplexing, which necessitates modulation-aware frequency-domain equalization and adaptive bit- and power-loading algorithms. (iii) Crosstalk and echo mitigation for dense SE and SBD systems, including cancellation filtering in a multiple-input multiple-output framework and coding-aided interference suppression approaches. Across these domains, we present the fundamental trade-offs between equalization performance, algorithmic convergence, power-area efficiency, and latency.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "High",
       "doi": "10.3390/electronics15040737",
       "journal": "Electronics",
       "abstract_original": "High-speed electrical wireline links, spanning Serializer/Deserializer backplanes and cables, chip-to-chip and die-to-die interfaces, wide-parallel single-ended (SE) buses, and simultaneous-bidirectional (SBD) buses, increasingly operate under severe insertion loss, long channel memory, and strong multi-lane interference. Equalization is therefore a central enabler for reliable symbol recovery in the presence of inter-symbol interference (ISI), echo, and near-/far-end crosstalk. This review synthesizes recent principles, architectures, and silicon-proven implementations of wireline equalizers with an emphasis on practical hardware constraints. It further organizes key research trajectories in high-speed wireline communications across three domains: (i) Time-domain equalization and detection for ISI-limited channels, spanning feed-forward equalizers, latency-relaxed decision-feedback equalization architectures that mitigate stringent feedback-loop constraints, and partial-response signaling combined with reduced-complexity maximum-likelihood sequence detection to enhance resilience against extended channel memory. (ii) Advanced modulation and frequency-domain processing, marking the transition from conventional 4-level pulse-amplitude modulation toward higher-order constellations and multicarrier techniques, notably discrete multitone and orthogonal frequency-division multiplexing, which necessitates modulation-aware frequency-domain equalization and adaptive bit- and power-loading algorithms. (iii) Crosstalk and echo mitigation for dense SE and SBD systems, including cancellation filtering in a multiple-input multiple-output framework and coding-aided interference suppression approaches. Across these domains, we present the fundamental trade-offs between equalization performance, algorithmic convergence, power-area efficiency, and latency.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 88,
+      "screening_reason": "Core match in title=True, abstract=True; context matches=1.",
+      "materials": [],
+      "processes": [],
+      "properties": [
+        "Signal Integrity"
+      ],
+      "technical_relevance": "High"
     },
     {
       "type": "Research Paper",
@@ -838,13 +1091,18 @@
       "summary_en": "The most commonly used cables in device-to-device communication, such as USB, HDMI, DP, or PCI-e cables, as well as the MCIO cables currently used in artificial intelligence (AI) servers, has a differential Twinax configuration. The use of differential transmission aims to mitigate the impact of external interference. The Twinax structure consisted of a twin-core cable with an outer copper foil shielding. Achieving perfect symmetry in the Twinax cable is a challenge. This work investigated whether the asymmetrical structure and material impacted the production yield rate. The focus was on the mixed-mode analysis of the asymmetric Twinax cable. By utilizing mixed-mode S-parameters, we aimed to determine whether the cable designs met industry standards and complied with data rate requirements. Due to intense market competition and short development cycles, 3D full-wave simulations were time-consuming because of the high mesh count. Moreover, modeling was challenging because the center of each segment of an actual cable underwent slight variations. To expedite the design process, a method was developed to extract Twinax cable RLGC (Resistance, Inductance, Conductance, Capacitance) parameters, calculate mixed-mode S-parameters, and perform analysis and evaluations. Our approach not only enables efficient signal quality assessment across cables of varying lengths by simply connecting each small segment to account for continuous manufacturing variations but also significantly reduces product development time to under one hour. Furthermore, this work investigated the impact of common manufacturing imperfections, ensuring robust and reliable designs for real-world applications.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Medium",
+      "relevance": "High",
       "doi": "10.13052/2025.aces.j.401110",
       "journal": "The Applied Computational Electromagnetics Society Journal (ACES)",
       "abstract_original": "The most commonly used cables in device-to-device communication, such as USB, HDMI, DP, or PCI-e cables, as well as the MCIO cables currently used in artificial intelligence (AI) servers, has a differential Twinax configuration. The use of differential transmission aims to mitigate the impact of external interference. The Twinax structure consisted of a twin-core cable with an outer copper foil shielding. Achieving perfect symmetry in the Twinax cable is a challenge. This work investigated whether the asymmetrical structure and material impacted the production yield rate. The focus was on the mixed-mode analysis of the asymmetric Twinax cable. By utilizing mixed-mode S-parameters, we aimed to determine whether the cable designs met industry standards and complied with data rate requirements. Due to intense market competition and short development cycles, 3D full-wave simulations were time-consuming because of the high mesh count. Moreover, modeling was challenging because the center of each segment of an actual cable underwent slight variations. To expedite the design process, a method was developed to extract Twinax cable RLGC (Resistance, Inductance, Conductance, Capacitance) parameters, calculate mixed-mode S-parameters, and perform analysis and evaluations. Our approach not only enables efficient signal quality assessment across cables of varying lengths by simply connecting each small segment to account for continuous manufacturing variations but also significantly reduces product development time to under one hour. Furthermore, this work investigated the impact of common manufacturing imperfections, ensuring robust and reliable designs for real-world applications.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 65
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 88,
+      "screening_reason": "Core match in title=True, abstract=True; context matches=1.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "High"
     },
     {
       "type": "Research Paper",
@@ -858,13 +1116,20 @@
       "summary_en": "Electrical links at 448 Gb/s are increasingly constrained by cable insertion loss, higher-order-mode (HOM) excitation, and intra-pair skew. This paper reviews recent advances in twinax cables and, for 448 Gb/s PAM4 lanes with Nyquist near 112 GHz, analyzes these constraints and their design implications. Design approaches are presented to reduce loss, raise the HOM onset frequency, and mitigate skew to meet end-to-end compliance.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Medium",
+      "relevance": "High",
       "doi": "10.1109/wai67900.2025.11309293",
       "journal": "International Workshop on Advanced Interconnects (WAI)",
       "abstract_original": "Electrical links at 448 Gb/s are increasingly constrained by cable insertion loss, higher-order-mode (HOM) excitation, and intra-pair skew. This paper reviews recent advances in twinax cables and, for 448 Gb/s PAM4 lanes with Nyquist near 112 GHz, analyzes these constraints and their design implications. Design approaches are presented to reduce loss, raise the HOM onset frequency, and mitigate skew to meet end-to-end compliance.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 65
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 88,
+      "screening_reason": "Core match in title=True, abstract=True; context matches=1.",
+      "materials": [],
+      "processes": [],
+      "properties": [
+        "Signal Integrity"
+      ],
+      "technical_relevance": "High"
     },
     {
       "type": "Research Paper",
@@ -878,13 +1143,22 @@
       "summary_en": "Polymer-based piezoelectric sensors are gaining widespread attraction for wearable sensing applications due to their light weight, flexibility, and self-powered performance. Wherein high response sensitivity and good linearity are essential for piezoelectric sensors. However, conventional piezoelectric sensors are limited in their ability to exploit space fully to generate adequate strain, leading to a relatively low piezoelectric output and insufficient sensitivity under a broad stress linearity range. Herein, an electrohydrodynamic (EHD) pulling-promoted in situ foaming technology is proposed to significantly enhance the sensitivity of piezoelectric sensors. The results indicate that the EHD pulling facilitates in situ pore formation, thus enhancing the piezoelectric output voltage without disturbing the material's initial crystal structure. Furthermore, the synergistic integration of microcellular pores and a 3D macroporous architecture enhance electromechanical conversion efficiency through optimized stress distribution and increased effective strain accumulation. As expected, the porous hyperboloidal arrayed PVDF/IL/AC-2 sensor exhibits resultant piezoelectric performance (11 V and 160 nA), with an open-circuit voltage 2.8 times that of nonfoamed counterparts. Concurrently, this piezoelectric sensor boasts an excellent sensitivity of 640 mV/N under a load force between 2.0 and 17.5 N, surpassing most PVDF-based piezoelectric sensors. These performance metrics enable effective implementation in human motion detection applications, particularly in joint articulation monitoring and gait analysis scenarios. The innovative multistage PVDF architecture offers substantial promise for intelligent sensing applications.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "High",
       "doi": "10.1021/polymscitech.5c00052",
       "journal": "Polymer Science & Technology",
       "abstract_original": "Polymer-based piezoelectric sensors are gaining widespread attraction for wearable sensing applications due to their light weight, flexibility, and self-powered performance. Wherein high response sensitivity and good linearity are essential for piezoelectric sensors. However, conventional piezoelectric sensors are limited in their ability to exploit space fully to generate adequate strain, leading to a relatively low piezoelectric output and insufficient sensitivity under a broad stress linearity range. Herein, an electrohydrodynamic (EHD) pulling-promoted in situ foaming technology is proposed to significantly enhance the sensitivity of piezoelectric sensors. The results indicate that the EHD pulling facilitates in situ pore formation, thus enhancing the piezoelectric output voltage without disturbing the material's initial crystal structure. Furthermore, the synergistic integration of microcellular pores and a 3D macroporous architecture enhance electromechanical conversion efficiency through optimized stress distribution and increased effective strain accumulation. As expected, the porous hyperboloidal arrayed PVDF/IL/AC-2 sensor exhibits resultant piezoelectric performance (11 V and 160 nA), with an open-circuit voltage 2.8 times that of nonfoamed counterparts. Concurrently, this piezoelectric sensor boasts an excellent sensitivity of 640 mV/N under a load force between 2.0 and 17.5 N, surpassing most PVDF-based piezoelectric sensors. These performance metrics enable effective implementation in human motion detection applications, particularly in joint articulation monitoring and gait analysis scenarios. The innovative multistage PVDF architecture offers substantial promise for intelligent sensing applications.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 88,
+      "screening_reason": "Core match in title=True, abstract=True; context matches=1.",
+      "materials": [
+        "PVDF"
+      ],
+      "processes": [
+        "Microcellular Foaming"
+      ],
+      "properties": [],
+      "technical_relevance": "High"
     },
     {
       "type": "Research Paper",
@@ -898,13 +1172,20 @@
       "summary_en": "In this paper, the signal integrity performance of high-speed twinax cable under different bending conditions are studied. Test results show that vertical bending has little effect on SI performance, while horizontal bending will cause deterioration of insertion loss, differential to common mode conversion, effective intra-pair skew, as well as variation in the signal propagation time. Studies on such impacts are carried out from various aspects including low level contact resistance measurement, mechanical simulation and destructive physical analysis. Results show that, the degradation of SI performance is mainly induced by the asymmetric deformation of the shielding foil and dielectric insulator. It is highly suggested that twinax cable under horizontal bending should be avoided in application.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Medium",
+      "relevance": "High",
       "doi": "10.1109/apemc62958.2025.11051951",
       "journal": "Asia-Pacific International Symposium on Electromagnetic Compatibility (APEMC)",
       "abstract_original": "In this paper, the signal integrity performance of high-speed twinax cable under different bending conditions are studied. Test results show that vertical bending has little effect on SI performance, while horizontal bending will cause deterioration of insertion loss, differential to common mode conversion, effective intra-pair skew, as well as variation in the signal propagation time. Studies on such impacts are carried out from various aspects including low level contact resistance measurement, mechanical simulation and destructive physical analysis. Results show that, the degradation of SI performance is mainly induced by the asymmetric deformation of the shielding foil and dielectric insulator. It is highly suggested that twinax cable under horizontal bending should be avoided in application.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 65
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 88,
+      "screening_reason": "Core match in title=True, abstract=True; context matches=1.",
+      "materials": [],
+      "processes": [],
+      "properties": [
+        "Signal Integrity"
+      ],
+      "technical_relevance": "High"
     },
     {
       "type": "Research Paper",
@@ -918,13 +1199,18 @@
       "summary_en": "",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Low",
+      "relevance": "Excluded",
       "doi": "10.1016/j.progpolymsci.2025.101957",
       "journal": "Progress in Polymer Science",
       "abstract_original": "",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 40
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 10,
+      "screening_reason": "Excluded by non-target application, market/investment, or domain-specific negative terms. Abstract unavailable; provisional title-based assessment.",
+      "materials": [],
+      "processes": [],
+      "properties": [],
+      "technical_relevance": "Excluded"
     },
     {
       "type": "Research Paper",
@@ -938,13 +1224,21 @@
       "summary_en": "Microcellular foams made from poly (butylene adipate‐co‐terephthalate) (PBAT) using supercritical carbon dioxide (scCO 2) as a physical foaming agent have exhibited high shrinkage and low expansion ratios, limiting their potential applications. Previous studies have indicated that while PBAT exhibits foaming capabilities, its maximum expansion ratio typically does not exceed 20, and it is characterized by a high shrinkage ratio, which limits its application in high‐performance foams. In contrast, this study presented an 80PBAT/20PPC microcellular foam that has achieved a stable expansion ratio of 38.9 and a substantial reduction in shrinkage ratio to 9.4% from the 89.5% observed in pure PBAT. This advancement is attributed to the blending of PBAT with poly(propylene carbonate) (PPC), a polymer with moderate compatibility. PPC was uniformly dispersed within the PBAT matrix in micro/nano particle form, which inhibited crystallization and leveraged its unique molecular structure to enhance CO 2 solubility, thereby increasing the expansion ratio and refining the cell structure. Additionally, PPC particles acted as stress concentrators, promoting cell wall rupture and forming an open‐cell structure. Furthermore, the higher glass transition temperature (T g) of PPC further enhanced the stiffness of the cell walls. These synergistic effects enabled PBAT/PPC microcellular foams to effectively resist shrinkage caused by internal–external pressure differentials. Highlights Blending with PPC increased the expansion ratio of PBAT foams to 38.9. Shrinkage of 80PBAT/20PPC foams is drastically reduced to 9.4%. PPC in PBAT matrix enhanced CO₂ solubility and inhibited crystallization. PPC particles acted as stress concentrators, facilitating open‐cell structure.",
       "key_takeaway_en": "",
       "review_status": "pending",
-      "relevance": "Medium",
+      "relevance": "High",
       "doi": "10.1002/pen.27101",
       "journal": "Polymer Engineering and Science",
       "abstract_original": "Microcellular foams made from poly (butylene adipate‐co‐terephthalate) (PBAT) using supercritical carbon dioxide (scCO 2) as a physical foaming agent have exhibited high shrinkage and low expansion ratios, limiting their potential applications. Previous studies have indicated that while PBAT exhibits foaming capabilities, its maximum expansion ratio typically does not exceed 20, and it is characterized by a high shrinkage ratio, which limits its application in high‐performance foams. In contrast, this study presented an 80PBAT/20PPC microcellular foam that has achieved a stable expansion ratio of 38.9 and a substantial reduction in shrinkage ratio to 9.4% from the 89.5% observed in pure PBAT. This advancement is attributed to the blending of PBAT with poly(propylene carbonate) (PPC), a polymer with moderate compatibility. PPC was uniformly dispersed within the PBAT matrix in micro/nano particle form, which inhibited crystallization and leveraged its unique molecular structure to enhance CO 2 solubility, thereby increasing the expansion ratio and refining the cell structure. Additionally, PPC particles acted as stress concentrators, promoting cell wall rupture and forming an open‐cell structure. Furthermore, the higher glass transition temperature (T g) of PPC further enhanced the stiffness of the cell walls. These synergistic effects enabled PBAT/PPC microcellular foams to effectively resist shrinkage caused by internal–external pressure differentials. Highlights Blending with PPC increased the expansion ratio of PBAT foams to 38.9. Shrinkage of 80PBAT/20PPC foams is drastically reduced to 9.4%. PPC in PBAT matrix enhanced CO₂ solubility and inhibited crystallization. PPC particles acted as stress concentrators, facilitating open‐cell structure.",
       "discovery_source": "OpenAlex",
-      "screening_note": "title-based heuristic; source content not yet verified",
-      "relevance_score": 65
+      "screening_note": "V5.1 rule-based title/abstract assessment; source content not independently verified",
+      "relevance_score": 88,
+      "screening_reason": "Core match in title=True, abstract=True; context matches=1.",
+      "materials": [],
+      "processes": [
+        "Physical Foaming",
+        "Microcellular Foaming"
+      ],
+      "properties": [],
+      "technical_relevance": "High"
     }
   ]
 }
