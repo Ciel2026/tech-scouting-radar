@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T13:22:29.379206+00:00",
-  "total": 50,
+  "updated_at": "2026-12-26T13:23:23.943191+00:00",
+  "total": 49,
   "records": [
     {
       "type": "Research Paper",
@@ -1239,25 +1239,6 @@
       ],
       "properties": [],
       "technical_relevance": "High"
-    },
-    {
-      "type": "Patent",
-      "category": "Foaming Technology",
-      "title_original": "Resin composition, its preparation method and foam insulated electric wire",
-      "title_en": "Resin composition, its preparation method and foam insulated electric wire",
-      "language": "en",
-      "date": "2005-07-13",
-      "source": "Google Patents",
-      "publication_number": "CN1639254A",
-      "url": "https://patents.google.com/patent/CN1639254A/zh",
-      "summary_en": "Fluororesin composition with fine-cell foam insulation application; check claims and family.",
-      "key_takeaway_en": "",
-      "material_system": "Fluoropolymer",
-      "review_status": "pending",
-      "relevance": "Needs Review",
-      "technical_relevance": "Needs Review",
-      "discovery_source": "Google Patents public patent page",
-      "screening_note": "Source-linked candidate; publication/claims and legal status require manual verification."
     }
   ]
 }
